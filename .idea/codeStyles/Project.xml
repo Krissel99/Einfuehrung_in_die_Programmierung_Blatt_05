@@ -1,0 +1,14 @@
+<component name="ProjectCodeStyleConfiguration">
+  <code_scheme name="Project" version="173">
+    <CsvCodeStyleSettings>
+      <option name="TABULARIZE" value="true" />
+      <option name="ENABLE_WIDE_CHARACTER_DETECTION" value="true" />
+    </CsvCodeStyleSettings>
+    <Latex>
+      <option name="INDENT_DOCUMENT_ENVIRONMENT" value="false" />
+    </Latex>
+    <codeStyleSettings language="Latex">
+      <option name="WRAP_ON_TYPING" value="1" />
+    </codeStyleSettings>
+  </code_scheme>
+</component>
